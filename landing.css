@@ -1186,7 +1186,7 @@ h1 em::after {
   transform: translateX(100px) !important;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 700px) {
   .xr-section .xr-panel {
     grid-template-columns: 1fr !important;
   }
