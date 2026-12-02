@@ -338,7 +338,7 @@
 </section>
 
 <!-- Ao publicar a aplicação, preencha data-app-url com o endereço final. -->
-<section id="ar-vr" class="section xr-section" aria-labelledby="xr-title" data-app-url="">
+<section id="ar-vr" class="section xr-section" aria-labelledby="xr-title" data-app-url="https://inclusivamente-lemon.vercel.app/">
   <div class="xr-panel">
     <div class="xr-copy">
       <div class="xr-tag">Laboratório Imersivo • WebXR (AR &amp; VR)</div>
@@ -359,18 +359,20 @@
         </div>
       </div>
 
-      <!-- Botão (preencha o href ou data-app-url quando tiver o link) -->
+      <!-- Botão -->
       <div class="xr-actions">
-  <a href="https://inclusivamente-lemon.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary">
-    Explorar atividades AR e VR →
-  </a>
-  <span class="xr-nav-hint">Abre o ambiente de atividades • Sem instalar app</span>
-</div>
+        <a href="https://inclusivamente-lemon.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary xr-link">
+          Explorar atividades AR e VR →
+        </a>
+        <span class="xr-nav-hint">Abre o ambiente de atividades • Sem instalar app</span>
+      </div>
+    </div>
 
     <!-- Espaço da imagem na direita -->
     <div class="xr-media">
       <img src="assets/Acesso a aplicação ar.png" alt="Ilustração 3D em estilo brinquedo fosco de um tablet projetando sólidos geométricos em realidade aumentada" class="xr-img">
     </div>
+  </div>
 </section>
 
 <section class="tech-section">
@@ -499,13 +501,18 @@
 
 <script>
   const xrSection = document.querySelector('#ar-vr');
-  const appUrl = xrSection.dataset.appUrl.trim();
+  const appUrl = xrSection?.dataset.appUrl?.trim();
 
   if (appUrl) {
     const appLink = xrSection.querySelector('.xr-link');
-    appLink.href = appUrl;
-    appLink.hidden = false;
-    xrSection.querySelector('.xr-status').hidden = true;
+    const xrStatus = xrSection.querySelector('.xr-status');
+    if (appLink) {
+      appLink.href = appUrl;
+      appLink.hidden = false;
+    }
+    if (xrStatus) {
+      xrStatus.hidden = true;
+    }
   }
 </script>
 </body>
