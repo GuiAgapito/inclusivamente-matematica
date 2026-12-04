@@ -19,8 +19,8 @@
 ### Universidade Federal do Ceará – Campus Sobral
 
 - **Curso:** Engenharia da Computação
-- **Disciplina:** Computação Gráfica (2026.1)
-- **Professor:** Dr. Iális Cavalcante de Paula Junior
+- **Disciplinas:** Computação Gráfica (2026.1) e Engenharia de Software (2026.2) 
+- **Professores:** Prof. Dr. Iális Cavalcante de Paula Junior e Prof. Dr. Evilasio Costa Junior
 - **Entrega:** Trabalho Prático 1 / Entrega 8 – Código da Aplicação e Manual de Execução
 
 ---
