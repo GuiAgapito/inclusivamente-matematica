@@ -1,6 +1,12 @@
-# 🧩 InclusivaMente Matemática
+<div align="center">
+  <img src="assets/Logo%20Inclusivamente.png" alt="Logo InclusivaMente Matemática" width="200">
 
-### Tecnologia, educação e inclusão: novas possibilidades para aprender matemática!
+  <h1>InclusivaMente Matemática</h1>
+
+  <p><strong>Aprender matemática de forma acessível, interativa e inclusiva.</strong></p>
+</div>
+
+### 🧩 Tecnologia, educação e inclusão: novas possibilidades para aprender matemática!
 
 O **InclusivaMente Matemática** é uma plataforma educacional interativa desenvolvida para **apoiar o ensino de matemática básica** a crianças neurodivergentes, considerando especialmente estudantes com Transtorno do Espectro Autista (TEA), Transtorno do Déficit de Atenção e Hiperatividade (TDAH) e discalculia.
 
