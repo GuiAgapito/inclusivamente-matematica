@@ -2,7 +2,7 @@
 
 # InclusivaMente Matemática
 
-### PLATAFORMA INTERATIVA E ACESSÍVEL PARA O ENSINO DE MATEMÁTICA - Solução educacional gamificada, inclusiva E acessível para estudantes neurodivergentes - Plataforma Web • 3D • AR • VR
+### PLATAFORMA INTERATIVA E ACESSÍVEL PARA O ENSINO DE MATEMÁTICA - Solução educacional gamificada, inclusiva e acessível para estudantes neurodivergentes - Plataforma Web • 3D • AR • VR
 
 [![Three.js](https://img.shields.io/badge/Three.js-3D-black?style=for-the-badge&logo=three.js)](https://threejs.org/)
 [![WebGL](https://img.shields.io/badge/WebGL-Graphics-red?style=for-the-badge)](https://www.khronos.org/webgl/)
