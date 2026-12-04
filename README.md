@@ -2,7 +2,7 @@
 
 # InclusivaMente Matemática
 
-### PLATAFORMA INTERATIVA E ACESSÍVEL PARA O ENSINO DE MATEMÁTICA - Solução educacional gamificada, inclusiva e acessível para estudantes neurodivergentes - Plataforma Web • 3D • AR • VR
+### PLATAFORMA INTERATIVA E ACESSÍVEL PARA O ENSINO DE MATEMÁTICA — Solução educacional gamificada, inclusiva e acessível para estudantes neurodivergentes — Plataforma Web • 3D • AR • VR
 
 [![Three.js](https://img.shields.io/badge/Three.js-3D-black?style=for-the-badge&logo=three.js)](https://threejs.org/)
 [![WebGL](https://img.shields.io/badge/WebGL-Graphics-red?style=for-the-badge)](https://www.khronos.org/webgl/)
@@ -14,24 +14,49 @@
 
 ---
 
-## InclusivaMente Matemática – Computação Gráfica, 3D, AR e VR
+| Campo | Informações do Projeto |
+| :--- | :--- |
+| **Instituição** | Universidade Federal do Ceará – Campus Sobral |
+| **Curso** | Engenharia da Computação |
+| **Disciplinas** | Computação Gráfica (2026.1) e Engenharia de Software (2026.2) |
+| **Professores** | Prof. Dr. Iális Cavalcante de Paula Junior e Prof. Dr. Evilasio Costa Junior |
+| **Entrega** | Trabalho Prático 1 / Entrega 8 – Código da Aplicação e Manual de Execução |
+| **Aplicação Online** | [https://inclusivamente-matematica.vercel.app/](https://inclusivamente-matematica.vercel.app/) |
+| **Repositório GitHub** | [https://github.com/GuiAgapito/inclusivamente-matematica](https://github.com/GuiAgapito/inclusivamente-matematica) |
 
-### Universidade Federal do Ceará – Campus Sobral
+---
 
-- **Curso:** Engenharia da Computação
-- **Disciplinas:** Computação Gráfica (2026.1) e Engenharia de Software (2026.2) 
-- **Professores:** Prof. Dr. Iális Cavalcante de Paula Junior e Prof. Dr. Evilasio Costa Junior
-- **Entrega:** Trabalho Prático 1 / Entrega 8 – Código da Aplicação e Manual de Execução
+## Sumário
+
+- [1. Visão Geral do Projeto](#1-visão-geral-do-projeto)
+- [2. Objetivo do Projeto](#2-objetivo-do-projeto)
+- [3. Acesso à Aplicação e Repositório](#3-acesso-à-aplicação-e-repositório)
+- [4. Manual de Execução](#4-manual-de-execução)
+- [5. Tecnologias Utilizadas](#5-tecnologias-utilizadas)
+- [6. Requisitos Técnicos Atendidos](#6-requisitos-técnicos-atendidos)
+- [7. Problema Abordado](#7-problema-abordado)
+- [8. Solução Desenvolvida](#8-solução-desenvolvida)
+- [9. Estrutura do Projeto](#9-estrutura-do-projeto)
+- [10. Interatividade e Experiência do Usuário](#10-interatividade-e-experiência-do-usuário)
+- [11. Arquitetura Técnica](#11-arquitetura-técnica)
+- [12. Acessibilidade e Inclusão](#12-acessibilidade-e-inclusão)
+- [13. Organização da Equipe](#13-organização-da-equipe)
+- [14. Cronograma de Desenvolvimento](#14-cronograma-de-desenvolvimento)
+- [15. Resultados Obtidos](#15-resultados-obtidos)
+- [16. Considerações Finais](#16-considerações-finais)
+- [17. Repositório e Disponibilização](#17-repositório-e-disponibilização)
+- [18. Apresentação Visual do Projeto](#18-apresentação-visual-do-projeto)
+- [19. Conclusão](#19-conclusão)
 
 ---
 
 # 1. Visão Geral do Projeto
 
-O projeto **InclusivaMente Matemática** consiste em uma plataforma educacional interativa desenvolvida com tecnologias de Computação Gráfica — abrangendo ambiente **3D**, **Realidade Aumentada (AR)** e **Realidade Virtual (VR / VR Box)** via **WebXR** — para auxiliar o ensino de matemática básica para alunos neurodivergentes.
+O projeto **InclusivaMente Matemática** consiste em uma plataforma educacional interativa desenvolvida com tecnologias de Computação Gráfica — abrangendo ambiente **3D**, **Realidade Aumentada (AR)** e **Realidade Virtual (VR / VR Box)** via **WebXR** — para auxiliar o ensino de matemática básica para estudantes neurodivergentes (como TEA, TDAH e discalculia).
 
-A proposta busca transformar conteúdos matemáticos abstratos em experiências visuais, manipuláveis e acessíveis, utilizando recursos gráficos tridimensionais, iluminação realista, interatividade, modos imersivos de AR/VR e objetos pedagógicos digitais.
+A proposta busca transformar conteúdos matemáticos abstratos em experiências visuais, manipuláveis e acessíveis, utilizando recursos gráficos tridimensionais, iluminação realista, interatividade, modos imersivos de AR/VR, acessibilidade sensorial e objetos pedagógicos digitais.
 
-A aplicação permite que o usuário interaja diretamente com elementos voltados ao ensino de:
+A aplicação web foi desenvolvida por **Diana**, permitindo que o usuário interaja diretamente com elementos voltados ao ensino de:
 
 - Números e contagem
 - Unidade, dezena e centena
@@ -130,6 +155,7 @@ npm run preview
 
 - **Seleção de módulos:** Escolha o módulo matemático desejado (Ábaco Interativo, Material Dourado, Soma e Subtração, Multiplicação, Divisão ou Geometria Espacial) pela interface da aplicação.
 - **Modos 3D, AR e VR (VR Box):** Utilize os recursos disponíveis de visualização em 3D, Realidade Aumentada (AR) ou Realidade Virtual (VR / VR Box via WebXR) de acordo com o dispositivo e o contexto pedagógico.
+- **Acessibilidade e conforto sensorial:** Ajuste opções como contraste, tamanho de fonte, leitura de voz (TTS) e modo de baixa estimulação conforme a necessidade do estudante.
 - **Câmera (`OrbitControls`):** No modo 3D padrão, use o botão esquerdo do mouse para rotacionar a câmera, o botão direito para arrastar/panorâmica e o scroll para aproximar ou afastar (com limites configurados para evitar perda de enquadramento).
 - **Manipulação de objetos (`Raycasting`):** Clique ou arraste os elementos 3D e controles pedagógicos disponíveis em cada módulo para observar alterações visuais, agrupamentos, decomposições e resultados em tempo real.
 
@@ -144,33 +170,12 @@ npm run preview
 
 # 5. Tecnologias Utilizadas
 
-## Computação Gráfica, 3D, AR e VR
-
-- WebGL e WebXR
-- Realidade Aumentada (AR) e Realidade Virtual (VR / VR Box)
-- Three.js e React Three Fiber
-- Blender
-- GLTF/GLB
-
-## Desenvolvimento Web e Aplicação
-
-- HTML5, CSS3 e JavaScript (ES6)
-- React, Astro.js e Tailwind CSS
-- Vite
-- Node.js e Fastify
-
-## Recursos Gráficos
-
-- `OrbitControls`
-- `Raycasting`
-- Materiais PBR
-- Sombras dinâmicas
-- Iluminação composta
-- Modelos 3D externos
-
-## Hospedagem
-
-- Vercel
+| Categoria | Ferramentas e Recursos |
+| :--- | :--- |
+| **Computação Gráfica, 3D, AR e VR** | WebGL, WebXR Device API, Realidade Aumentada (AR), Realidade Virtual (VR / VR Box), Three.js, React Three Fiber (R3F), Blender, GLTF/GLB e Cloudflare R2 |
+| **Desenvolvimento Web e Aplicação** | HTML5, CSS3, JavaScript (ES6), React, Astro.js, Tailwind CSS, Vite, Node.js, Fastify, Drizzle ORM e PostgreSQL (Neon) |
+| **Recursos Gráficos e Acessibilidade** | `OrbitControls`, `Raycasting`, materiais PBR, sombras dinâmicas, iluminação composta, modelos 3D externos, diretrizes WCAG 2.1 AA, W3C XAUR, LGPD, tipografia `OpenDyslexic` e leitura em voz alta (TTS) |
+| **Hospedagem** | Vercel |
 
 ---
 
@@ -388,7 +393,7 @@ A proposta visual busca evitar excesso de estímulos e reduzir confusão durante
 
 # 11. Arquitetura Técnica
 
-O sistema foi estruturado utilizando uma arquitetura modular.
+O sistema foi estruturado utilizando uma arquitetura modular em camadas desacopladas.
 
 ## Fluxo Geral
 
@@ -396,9 +401,9 @@ O sistema foi estruturado utilizando uma arquitetura modular.
 2. Criação da cena 3D
 3. Configuração da câmera
 4. Configuração da iluminação
-5. Importação dos modelos 3D
+5. Importação dos modelos 3D (`.glb`/`.gltf`)
 6. Aplicação de materiais e texturas
-7. Configuração de interatividade e modos 3D/AR/VR
+7. Configuração de interatividade, acessibilidade e modos 3D/AR/VR
 8. Loop de renderização
 
 ## Recursos Técnicos Implementados
@@ -410,23 +415,23 @@ O sistema foi estruturado utilizando uma arquitetura modular.
 - Sistema de iluminação dinâmica
 - Sombras em tempo real
 - Raycasting para interações
-- Estrutura modular por conteúdo
+- Estrutura modular por conteúdo e persistência/API conforme o módulo
 
 ---
 
 # 12. Acessibilidade e Inclusão
 
-O projeto foi pensado considerando características importantes para estudantes neurodivergentes.
+O projeto foi pensado considerando características importantes para estudantes neurodivergentes, alinhado às diretrizes **WCAG 2.1 AA**, **W3C XAUR** e à **LGPD**.
 
 Foram adotadas estratégias como:
 
-- Uso de cores suaves
+- Uso de cores suaves e modo de baixa estimulação sensorial
 - Redução de poluição visual
-- Organização clara das informações
-- Elementos visuais grandes
-- Interações simples
+- Organização clara das informações e tipografia acessível (`OpenDyslexic`)
+- Elementos visuais grandes e interações simples
+- Apoio por leitura em voz alta (TTS)
 - Aprendizado baseado em manipulação e visualização concreta (3D, AR e VR)
-- Feedback visual direto
+- Feedback visual direto e não punitivo
 
 O objetivo é tornar o ambiente confortável, intuitivo e educativo.
 
@@ -434,10 +439,13 @@ O objetivo é tornar o ambiente confortável, intuitivo e educativo.
 
 # 13. Organização da Equipe
 
-
 ## Ana Vitória Pinheiro Gomes
 
 Product Owner (PO), responsável pelos módulos de multiplicação e divisão, interatividade, experiência do usuário e documentação.
+
+## Antonio Martins Neto
+
+Responsável pelo módulo de soma e subtração.
 
 ## Débora Monte Loiola
 
@@ -466,10 +474,6 @@ Gerente de Teste (QA) Pleno e validação da aplicação.
 ## Joel Anderson Rodrigues
 
 Desenvolvedor Front-end e Mobile.
-
-## Antonio Martins Neto
-
-Responsável pelo módulo de soma e subtração.
 
 ## Ricardo Coimbra Bacelar Filho
 
@@ -565,27 +569,38 @@ Além do aprendizado técnico, o desenvolvimento também proporcionou experiênc
 
 # 18. Apresentação Visual do Projeto
 
-<img width="1902" height="1076" alt="Captura de tela 2026-05-25 105459" src="https://github.com/user-attachments/assets/1bcb926e-3ad7-41a5-9d1a-02a2477a9e8c" />
-<img width="1901" height="1079" alt="Captura de tela 2026-05-25 105517" src="https://github.com/user-attachments/assets/3f9d7962-5d19-4200-adc0-10b8753b2819" />
-<img width="1902" height="1079" alt="Captura de tela 2026-05-25 105527" src="https://github.com/user-attachments/assets/7db57171-ea16-4b7e-a159-a1f90ed8051b" />
-<img width="1904" height="1078" alt="Captura de tela 2026-05-25 105538" src="https://github.com/user-attachments/assets/6334ac39-c3d3-43ed-b248-4c20b0583b22" />
-<img width="1902" height="1077" alt="Captura de tela 2026-05-25 105545" src="https://github.com/user-attachments/assets/733f69c4-f02b-4af7-9c6d-ccd33ff25c2f" />
-<img width="1903" height="1003" alt="Captura de tela 2026-05-25 105553" src="https://github.com/user-attachments/assets/b2055f6e-0cd7-4a94-9259-56f4f528850a" />
-<img width="1902" height="1078" alt="Captura de tela 2026-05-25 105600" src="https://github.com/user-attachments/assets/91412fe6-1160-4f4f-abbd-c6bfdd792b95" />
-<img width="1901" height="1079" alt="Captura de tela 2026-05-25 105606" src="https://github.com/user-attachments/assets/252d8f0a-ad44-41b3-9c45-2fab1a7b9974" />
-<img width="1916" height="1075" alt="Captura de tela 2026-05-25 105633" src="https://github.com/user-attachments/assets/dea6ebcb-7456-4a5a-8663-96d7ae29a822" />
-<img width="1917" height="1075" alt="Captura de tela 2026-05-25 105655" src="https://github.com/user-attachments/assets/3ca0c5e3-e05d-4cd6-ab3c-3ddf61eab0f6" />
-<img width="1915" height="940" alt="Captura de tela 2026-05-25 105719" src="https://github.com/user-attachments/assets/4c8a8f4b-35c7-45a2-a7be-d5b2aa6f6a75" />
-<img width="1910" height="940" alt="Captura de tela 2026-05-25 105757" src="https://github.com/user-attachments/assets/ffb92b35-c389-4b18-b2bb-9a150afc4809" />
-<img width="1916" height="945" alt="Captura de tela 2026-05-25 105836" src="https://github.com/user-attachments/assets/7757d7ac-b0d6-4fb2-9ad9-256fc20902c4" />
-<img width="1916" height="937" alt="Captura de tela 2026-05-25 105909" src="https://github.com/user-attachments/assets/f4bdede0-3bde-4100-88b0-7c0ae6b1bb24" />
-<img width="1917" height="941" alt="Captura de tela 2026-05-25 105922" src="https://github.com/user-attachments/assets/6ed30104-4759-428c-8f92-85f20bb24e24" />
-<img width="1919" height="945" alt="Captura de tela 2026-05-25 105930" src="https://github.com/user-attachments/assets/5c4dab1d-1dc4-4b7c-ad8a-6c49ab680ed9" />
+### Telas e Módulos da Aplicação
+
+<p align="center">
+  <img width="48%" alt="Captura de tela 2026-05-25 105459" src="https://github.com/user-attachments/assets/1bcb926e-3ad7-41a5-9d1a-02a2477a9e8c" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105517" src="https://github.com/user-attachments/assets/3f9d7962-5d19-4200-adc0-10b8753b2819" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105527" src="https://github.com/user-attachments/assets/7db57171-ea16-4b7e-a159-a1f90ed8051b" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105538" src="https://github.com/user-attachments/assets/6334ac39-c3d3-43ed-b248-4c20b0583b22" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105545" src="https://github.com/user-attachments/assets/733f69c4-f02b-4af7-9c6d-ccd33ff25c2f" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105553" src="https://github.com/user-attachments/assets/b2055f6e-0cd7-4a94-9259-56f4f528850a" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105600" src="https://github.com/user-attachments/assets/91412fe6-1160-4f4f-abbd-c6bfdd792b95" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105606" src="https://github.com/user-attachments/assets/252d8f0a-ad44-41b3-9c45-2fab1a7b9974" />
+</p>
+
+### Interações, Cenas e Modos de Visualização
+
+<p align="center">
+  <img width="48%" alt="Captura de tela 2026-05-25 105633" src="https://github.com/user-attachments/assets/dea6ebcb-7456-4a5a-8663-96d7ae29a822" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105655" src="https://github.com/user-attachments/assets/3ca0c5e3-e05d-4cd6-ab3c-3ddf61eab0f6" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105719" src="https://github.com/user-attachments/assets/4c8a8f4b-35c7-45a2-a7be-d5b2aa6f6a75" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105757" src="https://github.com/user-attachments/assets/ffb92b35-c389-4b18-b2bb-9a150afc4809" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105836" src="https://github.com/user-attachments/assets/7757d7ac-b0d6-4fb2-9ad9-256fc20902c4" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105909" src="https://github.com/user-attachments/assets/f4bdede0-3bde-4100-88b0-7c0ae6b1bb24" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105922" src="https://github.com/user-attachments/assets/6ed30104-4759-428c-8f92-85f20bb24e24" />
+  <img width="48%" alt="Captura de tela 2026-05-25 105930" src="https://github.com/user-attachments/assets/5c4dab1d-1dc4-4b7c-ad8a-6c49ab680ed9" />
+</p>
+
+---
 
 # 19. Conclusão
 
-O projeto atingiu os objetivos propostos pela disciplina ao desenvolver uma solução interativa em 3D, AR e VR utilizando Computação Gráfica como núcleo tecnológico principal.
+O projeto atingiu os objetivos propostos pelas disciplinas ao desenvolver uma solução interativa em 3D, AR e VR utilizando Computação Gráfica e Engenharia de Software.
 
 A aplicação demonstra o potencial da integração entre tecnologia, acessibilidade e educação, oferecendo uma experiência visual e interativa voltada ao ensino de matemática básica para alunos neurodivergentes.
 
-O **InclusivaMente Matemática** representa uma aplicação prática dos conceitos estudados durante a disciplina, com foco em impacto educacional, qualidade gráfica, imersão e interatividade.
+O **InclusivaMente Matemática** representa uma aplicação prática dos conceitos estudados durante o curso, com foco em impacto educacional, qualidade gráfica, imersão e interatividade.
