@@ -434,37 +434,17 @@ O objetivo é tornar o ambiente confortável, intuitivo e educativo.
 
 # 13. Organização da Equipe
 
-## Ricardo
-
-Responsável pelo módulo do ábaco, iluminação, cena 3D e organização dos modelos.
-
-## Débora
-
-Responsável pelo material dourado, modelagem, UI/UX e recursos visuais relacionados.
-
-## Martins
-
-Responsável pelo módulo de soma e subtração.
-
-## Diana e Vitória
-
-Responsáveis pelos módulos de multiplicação, divisão, interatividade e experiência do usuário (além de atuação em gestão de produto/projeto e documentação).
-
-## Gustavo
-
-Responsável pelo módulo de geometria espacial.
-
-## João Pedro (JP) e Joel Anderson
-
-Atuação no desenvolvimento back-end, front-end/mobile e recursos de VR / aplicação.
-
-## João Victor (JV) e Ricardo Coimbra
-
-Atuação em qualidade (QA) e validação da aplicação.
-
-## Diana, Vitória e Agapito
-
-Responsáveis pela documentação, README, organização do GitHub e apresentação do projeto.
+- **Ana Vitória Pinheiro Gomes** — Product Owner (PO), módulos de multiplicação e divisão, interatividade, experiência do usuário e documentação.
+- **Débora Monte Loiola** — Designer UI/UX, material dourado, modelagem e recursos visuais relacionados.
+- **Diana Maria Melo Matos** — Gerente de Projeto, desenvolvimento do site/aplicação web, módulos de multiplicação e divisão, interatividade, experiência do usuário e documentação.
+- **Guilherme Agapito** — Manutenção do repositório no GitHub, organização do projeto, documentação e apresentação.
+- **Gustavo** — Módulo de geometria espacial.
+- **João Pedro Alcântara Barbosa** — Desenvolvedor Back-end e Realidade Virtual (VR).
+- **João Victor Barros Leitão de Carvalho Britto** — Gerente de Teste (QA) Pleno e validação da aplicação.
+- **Joel Anderson Rodrigues** — Desenvolvedor Front-end e Mobile.
+- **Martins** — Módulo de soma e subtração.
+- **Ricardo** — Módulo do ábaco, iluminação, cena 3D e organização dos modelos.
+- **Ricardo Coimbra Bacelar Filho** — Gerente de Teste (QA) Sênior e validação da aplicação.
 
 ---
 
