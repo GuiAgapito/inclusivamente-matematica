@@ -572,14 +572,18 @@ Além do aprendizado técnico, o desenvolvimento também proporcionou experiênc
 ### Telas e Módulos da Aplicação
 
 <p align="center">
-  <img width="48%" alt="Captura de tela 2026-05-25 105459" src="https://github.com/user-attachments/assets/1bcb926e-3ad7-41a5-9d1a-02a2477a9e8c" />
-  <img width="48%" alt="Captura de tela 2026-05-25 105517" src="https://github.com/user-attachments/assets/3f9d7962-5d19-4200-adc0-10b8753b2819" />
-  <img width="48%" alt="Captura de tela 2026-05-25 105527" src="https://github.com/user-attachments/assets/7db57171-ea16-4b7e-a159-a1f90ed8051b" />
-  <img width="48%" alt="Captura de tela 2026-05-25 105538" src="https://github.com/user-attachments/assets/6334ac39-c3d3-43ed-b248-4c20b0583b22" />
-  <img width="48%" alt="Captura de tela 2026-05-25 105545" src="https://github.com/user-attachments/assets/733f69c4-f02b-4af7-9c6d-ccd33ff25c2f" />
-  <img width="48%" alt="Captura de tela 2026-05-25 105553" src="https://github.com/user-attachments/assets/b2055f6e-0cd7-4a94-9259-56f4f528850a" />
-  <img width="48%" alt="Captura de tela 2026-05-25 105600" src="https://github.com/user-attachments/assets/91412fe6-1160-4f4f-abbd-c6bfdd792b95" />
-  <img width="48%" alt="Captura de tela 2026-05-25 105606" src="https://github.com/user-attachments/assets/252d8f0a-ad44-41b3-9c45-2fab1a7b9974" />
+   <img <img width="1475" height="693" alt="image" src="https://github.com/user-attachments/assets/d833932a-b311-44d6-b000-9784fe703af9" />
+   <img <img width="1472" height="702" alt="image" src="https://github.com/user-attachments/assets/188e52f4-19c7-4d3c-9019-f6acc872f483" />
+   <img <img width="1478" height="706" alt="image" src="https://github.com/user-attachments/assets/71c66102-a7f2-4e70-8b1d-392c7164f992" />
+   <img <img width="1475" height="702" alt="image" src="https://github.com/user-attachments/assets/d442871b-1574-46f5-955e-a35995478208" />
+   <img <img width="1475" height="702" alt="image" src="https://github.com/user-attachments/assets/456d0481-6e26-4bb1-8185-3b9617edbe74" />
+   <img <img width="1477" height="701" alt="image" src="https://github.com/user-attachments/assets/8a42017e-bdec-4bd3-af2c-8ef54336a798" />
+   <img <img width="1477" height="701" alt="image" src="https://github.com/user-attachments/assets/6985527e-b883-4ad5-a245-af49b7cb9881" />
+   <img <img width="1476" height="630" alt="image" src="https://github.com/user-attachments/assets/ad87a81c-c077-4a4d-bc81-ff8901736fd1" />
+   <img <img width="1477" height="702" alt="image" src="https://github.com/user-attachments/assets/a173eb80-6aa4-4f41-ade4-21a0bb6faf3a" />
+   <img <img width="1470" height="487" alt="image" src="https://github.com/user-attachments/assets/e3ebd906-c0df-4af3-a941-57fe819813f8" />
+
+
 </p>
 
 ### Interações, Cenas e Modos de Visualização
