@@ -434,17 +434,46 @@ O objetivo é tornar o ambiente confortável, intuitivo e educativo.
 
 # 13. Organização da Equipe
 
-- **Ana Vitória Pinheiro Gomes** — Product Owner (PO), módulos de multiplicação e divisão, interatividade, experiência do usuário e documentação.
-- **Débora Monte Loiola** — Designer UI/UX, material dourado, modelagem e recursos visuais relacionados.
-- **Diana Maria Melo Matos** — Gerente de Projeto, desenvolvimento do site/aplicação web, módulos de multiplicação e divisão, interatividade, experiência do usuário e documentação.
-- **Guilherme Agapito** — Manutenção do repositório no GitHub, organização do projeto, documentação e apresentação.
-- **Gustavo** — Módulo de geometria espacial.
-- **João Pedro Alcântara Barbosa** — Desenvolvedor Back-end e Realidade Virtual (VR).
-- **João Victor Barros Leitão de Carvalho Britto** — Gerente de Teste (QA) Pleno e validação da aplicação.
-- **Joel Anderson Rodrigues** — Desenvolvedor Front-end e Mobile.
-- **Martins** — Módulo de soma e subtração.
-- **Ricardo** — Módulo do ábaco, iluminação, cena 3D e organização dos modelos.
-- **Ricardo Coimbra Bacelar Filho** — Gerente de Teste (QA) Sênior e validação da aplicação.
+
+## Ana Vitória Pinheiro Gomes
+
+Product Owner (PO), responsável pelos módulos de multiplicação e divisão, interatividade, experiência do usuário e documentação.
+
+## Débora Monte Loiola
+
+Designer UI/UX, responsável pelo material dourado, modelagem e recursos visuais relacionados.
+
+## Diana Maria Melo Matos
+
+Gerente de Projeto, responsável pelo desenvolvimento do site/aplicação web, pelos módulos de multiplicação e divisão, interatividade, experiência do usuário e documentação.
+
+## Guilherme Agapito
+
+Responsável pela manutenção do repositório no GitHub, organização do projeto, documentação e apresentação.
+
+## Gustavo Paiva
+
+Responsável pelo módulo de geometria espacial.
+
+## João Pedro Alcântara Barbosa
+
+Desenvolvedor Back-end e Realidade Virtual (VR).
+
+## João Victor Barros Leitão de Carvalho Britto
+
+Gerente de Teste (QA) Pleno e validação da aplicação.
+
+## Joel Anderson Rodrigues
+
+Desenvolvedor Front-end e Mobile.
+
+## Antonio Martins Neto
+
+Responsável pelo módulo de soma e subtração.
+
+## Ricardo Coimbra Bacelar Filho
+
+Gerente de Teste (QA) Sênior, responsável pelo módulo do ábaco, iluminação, cena 3D, organização dos modelos e validação da aplicação.
 
 ---
 
